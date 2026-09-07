@@ -1,0 +1,29 @@
+{
+  "internal_id": "lead_demo_001",
+  "entity_type": "company",
+  "identity": {
+    "normalized_domain": "example-construction.test",
+    "external_ids": {
+      "discovery_provider": "provider_company_demo_42"
+    },
+    "match_confidence": "high",
+    "match_reason": "normalized_domain_exact"
+  },
+  "qualification": {
+    "score": 87,
+    "verdict": "pursue",
+    "score_version": "icp-v3"
+  },
+  "crm": {
+    "system": "example-crm",
+    "record_id": null,
+    "last_sync_status": "never_synced",
+    "last_sync_at": null,
+    "field_hash": null
+  },
+  "governance": {
+    "paid_enrichment_authorized": false,
+    "authorized_by": null,
+    "authorized_at": null
+  }
+}
